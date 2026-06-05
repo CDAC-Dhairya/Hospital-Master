@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "./static/css/main.f739e920.css",
+    "main.js": "./static/js/main.3002100f.js",
+    "static/js/453.0835d198.chunk.js": "./static/js/453.0835d198.chunk.js",
+    "static/media/hospital.png": "./static/media/hospital.6a68f755782c503bf9d3.png",
+    "index.html": "./index.html",
+    "main.f739e920.css.map": "./static/css/main.f739e920.css.map",
+    "main.3002100f.js.map": "./static/js/main.3002100f.js.map",
+    "453.0835d198.chunk.js.map": "./static/js/453.0835d198.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f739e920.css",
+    "static/js/main.3002100f.js"
+  ]
+}
